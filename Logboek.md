@@ -1,7 +1,4 @@
 ## Maandag 28 oktober
 
-### Wat heb ik gedaan?
+Ik heb geprobeerd de voorbeeldcode van het dynamisch renderen van Laurens in mijn eigen project te verwerken. Ik heb per commit gevolgd hoe de code is geschreven en dit in mijn project verwerkt. Wanneer ik bij de stap `fetching remote data` was, liep ik vast. De data van de query werd niet opgehaald voor een of andere reden, ik denk dat dit met onMount te maken heeft. Na een aantal uur proberen was het nog niet gelukt en heb ik besloten om documentatie te gaan schrijven.
 
-### Wat heb ik geleerd?
-
-### Wat ging er mis?
