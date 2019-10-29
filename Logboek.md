@@ -10,4 +10,4 @@ Ik heb geprobeerd de voorbeeldcode van het dynamisch renderen van Laurens in mij
 
 ## Dinsdag 29 Oktober
 
-Aan het begin van de dag heb ik geprobeerd om data door te geven aan een detail pagina component om zo extra details te zien van een object. Dit is me nog niet gelukt. Na het gastcollege ben ik begonnen om images toe te voegen aan de navigatie, voor een vreemde reden kon hij de afbeelding niet laten zien terwijl het pad gewoon goed stond. Hier moet ik later nog even naar kijken. 
+Aan het begin van de dag heb ik geprobeerd om data door te geven aan een detail pagina component om zo extra details te zien van een object. Dit is me nog niet gelukt. Na het gastcollege ben ik begonnen om images toe te voegen aan de navigatie, voor een vreemde reden kon hij de afbeelding niet laten zien terwijl het pad gewoon goed stond. Hier moet ik later nog even naar kijken. Na een tijdje te hebben geprobeerd met Roy is het toch gelukt om mijn images in te laden. Ik had ze in de src folder terwijl deze in public moesten staan.
