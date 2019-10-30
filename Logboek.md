@@ -1,4 +1,10 @@
-## Maandag
+# Mijn logboek
+
+Ik wil dagelijks bijhouden wat ik heb gedaan, waar ik tegen aan liep, en wat er goed ging. Op deze manier houd ik mijn progressie bij en kan ik dit later terug lezen om te kijken of ik nog iets moest doen wat de dag ervoor niet was gelukt.
+
+## Maandag 15 oktober
+
+Vandaan zijn we naar het Tropenmuseum geweest om de opdracht te horen van de opdrachtgever. In de ochtend kregen we een aantal hoorcolleges waar het NMVW voor staat en wat ze doen. Denk hierbij aan de verschillende musea met de daarbij behorende objecten die moeten worden gedocumenteerd en tentoongesteld wordt. In de middag mochten we het museum in om inspiratie op te doen. Ik heb gekeken bij de gender diversiteit en de slavernij.
 
 ## Dinsdag
 
