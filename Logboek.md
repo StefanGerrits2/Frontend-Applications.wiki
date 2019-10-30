@@ -6,13 +6,15 @@ Ik wil dagelijks bijhouden wat ik heb gedaan, waar ik tegen aan liep, en wat er 
 
 Vandaan zijn we naar het Tropenmuseum geweest om de opdracht te horen van de opdrachtgever. In de ochtend kregen we een aantal hoorcolleges waar het NMVW voor staat en wat ze doen. Denk hierbij aan de verschillende musea met de daarbij behorende objecten die moeten worden gedocumenteerd en tentoongesteld wordt. In de middag mochten we het museum in om inspiratie op te doen. Ik heb gekeken bij de gender diversiteit en de slavernij.
 
-## Dinsdag
+## Dinsdag 16 oktober
 
-## Woensdag
+Vandaag gingen we voor het eerst naar Leiden om op locatie met zijn allen te werken. In de ochtend kregen we een korte samenvatting van Blok Tech. Het meeste wat verteld werd wist ik nog wel maar het was alsnog een goede opfrissing om het blok te beginnen. In de middag moesten we een Javascript framework kiezen waarmee we het project gingen maken. Ik kwam terecht bij Svelte. De rest van de middag heb ik onderzoek gedaan hoe Svelte werkt en wat anderen ervan vinden. Ik heb kunnen concluderen dat Svelte net als ander Javascript framework erg op elkaar lijken, maar dat er duidelijke verschillen in zitten, zie [Onderzoek Svelte](https://github.com/StefanGerrits2/Frontend-Applications/wiki/2.1-Onderzoek-Svelte) voor meer uitleg. 
 
-## Donderdag
+## Woensdag 17 oktober
 
-## Vrijdag
+## Donderdag 18 oktober
+
+## Vrijdag 19 oktober
 
 ## Herfstvakantie
 
